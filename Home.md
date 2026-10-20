@@ -3,7 +3,7 @@
 **VLC 4 with the interface designed by [Juxtopposed](https://www.youtube.com/@juxtopposed).** The real VLC engine, the
 same codecs, the same "plays everything"; only the interface is new, and it follows the design screen by screen.
 
-![VLC Redesign: the library's Home](images/home.png)
+![VLC Redesign: the library's Home](https://raw.githubusercontent.com/wiki/KuchiSofts/vlc-redesign/images/home.png)
 
 > **Design by Juxtopposed.** Every screen comes from the
 > ["VLC Redesign (Community)"](https://www.figma.com/community/file/1691465999134370980) Figma file by Juxtopposed,
