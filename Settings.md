@@ -20,6 +20,25 @@ One window for every option of VLC Redesign: **⋯ → Settings**, or <kbd>Ctrl<
 - **[Recording](Settings-Recording)**: Where recordings go, casting to other devices, and streaming.
 - **[Extensions](Settings-Extensions)**: Add-ons (extensions, playlists parsers, skins) and the list of VLC's plugins.
 
+## New in 0.3.0
+
+| Page | Row | What it does |
+|---|---|---|
+| [General](Settings-General) › Startup | **Show confirmation and error dialogs** (on) | The errors of VLC at the bottom of the window, and the questions before removing media or playlists. Off: neither (deleting a file from the disk still asks). |
+| [General](Settings-General) › Advanced Options | **Additional command line options** | Options VLC reads at every start, as if written on its command line. |
+| [Interface](Settings-Interface) › Playback Controls | **Show controls in fullscreen** (on) | The controls show in fullscreen when the mouse moves; off, only the keyboard shows them. |
+| [Interface](Settings-Interface) › Playlist | **Show the playlist as a tree** (off) | The play queue under the folders (or websites) its media come from. |
+| [Interface](Settings-Interface) › Player Bar | **Always show the player bar** (off) | The bar stays at the bottom of Home and the library while nothing plays. |
+| [Interface](Settings-Interface) › Accessibility | **Increase text contrast** (off) | The dim texts of the design drawn brighter, to the WCAG AA contrast. |
+| [Interface](Settings-Interface) › Advanced Options | **Show cover art in the window when playing audio** (on) | Renamed from *Show the VLC cone when there is no video*. |
+| [Audio](Settings-Audio) › Visualization | **Visualizer** | Spectrometer, Scope, Spectrum, Waveform and VU meter by name, then VLC's other visualizations. |
+| [Audio](Settings-Audio) › Effects | **Equalizer preset** | Starts with *None*; each preset shows its curve. |
+| [Subtitles](Settings-Subtitles) › Tracks & Languages | **Preferred language** | The row of the design picks the language of the subtitles. |
+| [Subtitles](Settings-Subtitles) › Second Language & Online Subtitles | *the block* | The second language, the online search and the subtitle services, now after the sections of the design. |
+
+Also new: settings changed just before quitting VLC are kept (quitting with the window still open dropped them), and
+every page starts as the design draws it, compared with its frame pixel for pixel (see [Design check](Design-Check)).
+
 ## How the window works
 
 - **Layout.** A search box sits top left, the page title in the middle and a close button (X) on the right. The sidebar has three groups: *App* (General, Interface, Privacy, Controls), *Media* (Playback, Video, Audio, Subtitles, Library) and *System* (Network, Performance, Recording, Extensions). A sidebar entry is disabled when this VLC build has none of that page's options. Extensions is always enabled.

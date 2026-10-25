@@ -29,10 +29,12 @@ same codecs, the same "plays everything"; only the interface is new, and it foll
 | **[Audio and video](Audio-and-Video)** | Tracks, effects, equalizer, visualizations, picture, HDR |
 | **[Customize the player](Customize-the-Player)** | Drag buttons into and out of the control bar, profiles |
 | **[Colours and themes](Colours-and-Themes)** | Dark, Light or System, and nine accent colours |
+| **[Casting to a TV](Casting)** | Chromecast and DLNA TVs, [when a TV does not play](Casting-Troubleshooting), [TV compatibility](TV-Compatibility) |
 | **[Settings](Settings)** | Every option of the Settings window, section by section |
 | **[Keyboard shortcuts](Keyboard-Shortcuts)** | The default keys, and how to change them |
 | **[Troubleshooting and FAQ](Troubleshooting-and-FAQ)** | SmartScreen, file types, fullscreen, where settings live |
 | **[Building from source](Building-from-Source)** | The Windows build in Docker, the installer |
+| **[Design check](Design-Check)** | How the app is compared with the 103 frames of the Figma design, and the results |
 | **[Credits and license](Credits-and-License)** | Who made what, and the licenses |
 
 ## In one minute

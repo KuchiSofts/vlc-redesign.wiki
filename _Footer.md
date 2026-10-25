@@ -1,1 +1,0 @@
-Interface designed by **[Juxtopposed](https://www.youtube.com/@juxtopposed)** ([the video](https://www.youtube.com/watch?v=ERFeOgqk324), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Unofficial build, not affiliated with or endorsed by VideoLAN · [Report a problem](https://github.com/KuchiSofts/vlc-redesign/issues)

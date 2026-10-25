@@ -14,6 +14,11 @@
 - [Colours and themes](Colours-and-Themes)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 
+**[Casting](Casting)**
+- [Casting to a TV](Casting)
+- [When a TV does not play](Casting-Troubleshooting)
+- [TV compatibility](TV-Compatibility)
+
 **[Settings](Settings)**
 - [General](Settings-General)
 - [Interface](Settings-Interface)
@@ -32,4 +37,5 @@
 **Help**
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Building from source](Building-from-Source)
+- [Design check](Design-Check)
 - [Credits and license](Credits-and-License)

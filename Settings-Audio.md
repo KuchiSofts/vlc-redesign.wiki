@@ -25,7 +25,7 @@ Rows under **Advanced Options** are in the collapsed bar at the bottom of the pa
 
 ### Effects
 - **Equalizer**: toggle. Default: off. Adds the `equalizer` filter to `audio-filter`. Turns on the 10-band equalizer.
-- **Equalizer preset**: dropdown: Flat, Classical, Club, Dance, Full bass, Full bass and treble, Full treble, Headphones, Large Hall, Live, Party, Pop, Reggae, Rock, Ska, Soft, Soft rock, Techno. Default: Flat. The preset to use. Choosing one clears custom band values and sets the preamp to the preset's value. <sub>VLC option: `equalizer-preset`</sub>
+- **Equalizer preset**: dropdown: None, then Flat, Classical, Club, Dance, Full bass, Full bass and treble, Full treble, Headphones, Large Hall, Live, Party, Pop, Reggae, Rock, Ska, Soft, Soft rock, Techno, each with the curve of its bands (the design's *EQ presets*). It reads None while the equalizer is off. Default: Flat. The preset to use. Choosing one clears custom band values and sets the preamp to the preset's value. *Changed in 0.3.0: None and the curves; the presets of the Effects window are the same list.* <sub>VLC option: `equalizer-preset`</sub>
 - **Open Equalizer / Close Equalizer**: expandable panel with 11 vertical sliders: Preamp, 60 Hz, 170 Hz, 310 Hz, 600 Hz, 1 kHz, 3 kHz, 6 kHz, 12 kHz, 14 kHz, 16 kHz. Each goes from −20 to +20 dB in 0.1 dB steps, works with drag or the mouse wheel, and shows its value in dB underneath. Defaults: preamp 12 dB, bands from the chosen preset. Lets you set the bands by hand instead of using a preset. <sub>VLC option: `equalizer-preamp` (preamp) and `equalizer-bands` (the 10 bands)</sub>
 - **Two-pass**: toggle. Default: off. Filters the audio twice for a stronger effect. <sub>VLC option: `equalizer-2pass`</sub>
 - **Spatial audio**: toggle. Default: off. Adds the `spatializer` filter to `audio-filter`. Turns on VLC's audio spatializer, a room or reverb effect.
@@ -41,7 +41,10 @@ Rows under **Advanced Options** are in the collapsed bar at the bottom of the pa
 - **Audio delay**: number field, in ms. Default: 0. Delays the audio output. Useful if the audio lags behind or runs ahead of the video. <sub>VLC option: `audio-desync`</sub>
 
 ### Visualization
-- **Visualizer**: dropdown: Disabled, Automatic, then the installed visualization modules. Default: Disabled. Adds a visualization, such as a spectrum analyzer, while audio plays. <sub>VLC option: `audio-visual`</sub>
+
+![Settings: Audio, the Visualizer list](images/settings-audio-visualizer.png)
+
+- **Visualizer**: dropdown (the design's *Audio Visualizer*): Disabled, Spectrometer, Scope, Spectrum, Waveform (with their icons), VU meter, then the other visualizations of this build (Goom effect, libprojectM effect…). *Automatic* is listed only while it is the one chosen. Default: Disabled. Adds a visualization while audio plays. *Changed in 0.3.0: the effects of the visualizer are listed by name (before: one "Visualizer filter").* <sub>VLC options: `audio-visual`, and `effect-list` for Spectrometer to VU meter (`audio-visual` = `visual`)</sub>
 
 ### Advanced Options
 - **Audio output module**: dropdown of the audio output modules. Default: Automatic (`any`). The method VLC uses to output audio. Automatic picks the best available. *(Developer mode. Hidden if the build has no choices.)* <sub>VLC option: `aout`</sub>
